@@ -1,7 +1,7 @@
 import React, { Component } from 'react';
 import './App.css';
-import ClickCounter from './components/ClickCounter';
-import HoverCounter from './components/HoverCounter';
+import ComponentC from './components/ComponentC';
+import { UserProvider } from './components/userContext';
 
 class App extends Component {
   render() {
@@ -14,8 +14,9 @@ class App extends Component {
           background: 'radial-gradient(circle at top, #1d1135 0%, #090913 70%)',
         }}
       >
-        <ClickCounter />
-        <HoverCounter />
+        <UserProvider value="Kikii..">
+          <ComponentC />
+        </UserProvider>
       </div>
     );
   }

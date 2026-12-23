@@ -3,7 +3,7 @@ import withCounter from './withCounter';
 
 class ClickCounter extends Component {
   render() {
-    const { count, incrementCount } = this.props;
+    const { count, incrementCount, name } = this.props;
     return (
       <div
         style={{
@@ -30,11 +30,11 @@ class ClickCounter extends Component {
             cursor: 'pointer',
           }}
         >
-          Clicked {count} times ⚡
+          {name} Clicked {count} times ⚡
         </button>
       </div>
     );
   }
 }
 
-export default withCounter(ClickCounter);
+export default withCounter(ClickCounter, 5);
