@@ -1,16 +1,21 @@
 import React, { Component } from 'react';
 import './App.css';
-import FRParentInput from './components/FRParentInput';
-// import RefsDemo from './components/RefsDemo';
-// import FocusInput from './components/FocusInput';
+import ClickCounter from './components/ClickCounter';
+import HoverCounter from './components/HoverCounter';
 
 class App extends Component {
   render() {
     return (
-      <div className="App">
-        <FRParentInput />
-        {/* <FocusInput /> */}
-        {/* <RefsDemo /> */}
+      <div
+        className="App"
+        style={{
+          minHeight: '100vh',
+          padding: '32px 16px',
+          background: 'radial-gradient(circle at top, #1d1135 0%, #090913 70%)',
+        }}
+      >
+        <ClickCounter />
+        <HoverCounter />
       </div>
     );
   }
