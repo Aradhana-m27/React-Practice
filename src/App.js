@@ -1,7 +1,6 @@
 import React, { Component } from 'react';
 import './App.css';
-import ComponentC from './components/ComponentC';
-import { UserProvider } from './components/userContext';
+import PostForm from './components/PostForm';
 
 class App extends Component {
   render() {
@@ -10,13 +9,11 @@ class App extends Component {
         className="App"
         style={{
           minHeight: '100vh',
-          padding: '32px 16px',
+          padding: '24px 16px',
           background: 'radial-gradient(circle at top, #1d1135 0%, #090913 70%)',
         }}
       >
-        <UserProvider value="Kikii..">
-          <ComponentC />
-        </UserProvider>
+        <PostForm />
       </div>
     );
   }
